@@ -1,0 +1,109 @@
+.main {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+
+.hero {
+  margin: 0 calc(-1 * var(--pad));
+  padding: clamp(60px, 8vw, 100px) var(--pad);
+}
+
+.heroInner {
+  max-width: 700px;
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mid);
+  margin-bottom: 24px;
+  font-weight: 400;
+}
+
+.title {
+  font-family: var(--serif);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 20px;
+  color: var(--black);
+}
+
+.description {
+  font-size: 1.1rem;
+  color: var(--mid);
+  line-height: 1.6;
+  font-weight: 300;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 80px;
+  padding: clamp(48px, 6vw, 80px) 0;
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding-top: 4px;
+}
+
+.metaItem {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.metaLabel {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--mid);
+  font-weight: 400;
+}
+
+.metaItem span:not(.metaLabel) {
+  font-size: 0.9rem;
+  color: var(--black);
+  font-weight: 300;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.body p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--mid);
+  font-weight: 300;
+}
+
+.back {
+  border-top: 1px solid var(--light);
+  padding: 32px 0 60px;
+}
+
+.back a {
+  font-size: 0.875rem;
+  color: var(--mid);
+  transition: color 0.2s ease;
+}
+
+.back a:hover {
+  color: var(--black);
+}
+
+@media (max-width: 768px) {
+  .content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}

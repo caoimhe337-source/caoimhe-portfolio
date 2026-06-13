@@ -1,0 +1,41 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px var(--pad);
+  max-width: var(--max);
+  margin: 0 auto;
+}
+
+.logo {
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: 0.95rem;
+  letter-spacing: -0.01em;
+  color: var(--black);
+}
+
+.links {
+  display: flex;
+  gap: 36px;
+}
+
+.links a {
+  font-size: 0.875rem;
+  color: var(--mid);
+  transition: color 0.2s ease;
+  font-weight: 300;
+}
+
+.links a:hover {
+  color: var(--black);
+}
+
+@media (max-width: 600px) {
+  .nav {
+    padding: 20px 24px;
+  }
+  .links {
+    gap: 24px;
+  }
+}
